@@ -15,7 +15,7 @@ The device is a single small box, powered through a USB-C cable:
 * Controller: A Seeed Studio XIAO ESP32-C6 module soldered flat onto a small custom circuit board with a voltage regulator for the sensor and three LEDs, red, amber and green. It runs the Zigbee radio and the firmware and is powered from any 5 V USB adapter that supplies 1 A.
 * Enclosure: A 3D-printed base and cover, in a desk version and a wall-mount version. The cover has a round air window above the sensor, vent slots along the edge that faces the ceiling, where lighter-than-air gas arrives first, and an opening for each LED.
 
-Everything needed to build the device is in this repository: the [Gerber files](./Gerbers) for the circuit board, the [print files](./Parts) for the enclosure, the [prebuilt firmware](./Binaries), the [Home Assistant and Zigbee2MQTT definitions](./Integrations), and the [assembly diagram and the board polarity guide](./Guides). The files are firmware version 1.0.2 and revision A of the circuit board. The design sources of the circuit board and the enclosure and the source code of the firmware are not included.
+Everything needed to build the device is in this repository: the [Gerber files](./Gerbers) for the circuit board, the [print files](./Parts) for the enclosure, the [prebuilt firmware](./Binaries), the [Home Assistant and Zigbee2MQTT definitions](./Integrations), and the [assembly diagram and the board polarity guide](./Guides). The files are firmware version 1.0.3 and revision A of the circuit board. The design sources of the circuit board and the enclosure and the source code of the firmware are not included.
 
 ## Features
 
